@@ -11,10 +11,9 @@
   },
   "author": "Marcus Larsson",
   "license": "MIT",
-  "dependencies": {},
   "devDependencies": {
     "gh-pages": "^6.3.0",
-    "sass": "^1.83.0"
+    "sass": "^2.3.0"
   },
   "repository": {
     "type": "git",

@@ -1,3 +1,4 @@
+@use "sass:color";
 // Menu button
 // npm run sass
 // npm i gh-pages
@@ -25,7 +26,7 @@
       // Line 1 -Rotate
       &:nth-child(1) {
         transform: translate(0, 200%) rotate(0.125turn);
-        opacity: rgba(lighten($primary-color, 0.7), 0.3);
+        opacity: rgba(color.adjust($primary-color, $lightness: 0.7%), 0.3);
       }
       // Line 2 Hide
       &:nth-child(2) {
@@ -36,7 +37,7 @@
       // Line 3 -Rotate
       &:nth-child(3) {
         transform: translate(0, -200%) rotate(-0.125turn);
-        opacity: rgba(lighten($primary-color, 0.7), 0.3);
+        opacity: rgba(color.adjust($primary-color, $lightness: 0.7%), 0.3);
       }
     }
   } 
@@ -67,7 +68,7 @@
   &-nav {
     margin: 0;
     padding: 0;
-    background: darken($primary-color, 5);
+    background: color.adjust($primary-color, $lightness: -5%);
     list-style: none;
     transform: translate3d(0, 100%, 0);
     @include easeOut;
@@ -87,18 +88,6 @@
       //Slide in from bottom
       transform: translate3d(0, 0, 0);
       z-index: 6;
-    }
-
-    .portrait {
-      width: 250px;
-      height: 250px;
-      background: url("../img/profilbild250.jpeg");
-      border-radius: 70%;
-      background-size: cover;
-      background-repeat: no-repeat;
-      background-position: 30% 50%;
-      border: solid 3px $secondary-color;
-      opacity: 2;
     }
   }
 

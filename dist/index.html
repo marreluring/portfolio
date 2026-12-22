@@ -4,12 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://code.jquery.com; style-src 'self' 'unsafe-inline' https://use.fontawesome.com; font-src https://use.fontawesome.com; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="description" content="Portfolio of Marcus Larsson, UX designer.">
+    <meta name="description" content="Portfolio of Marcus Larsson, senior UX designer.">
     <link rel="stylesheet" href="./css/main.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
-        integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
     <title>Portfolio | Marcus</title>
 
 </head>
@@ -23,9 +21,7 @@
             <div class="btn-line"></div>
         </div>
         <nav class="menu">
-            <div class="menu-branding">
-                <div class="portrait"></div>
-            </div>
+            <div class="menu-branding"></div>
             <ul class="menu-nav">
                 <li class="nav-item current">
                     <a class="nav-link">
@@ -54,22 +50,25 @@
     <main id="home">
         <h1 class="lg-heading">
             <span class="text-third">Marcus </span>
-            <span class="text-secondary">Larsson</span>: <br>
-            <!-- <span class="slim1">p o r t f o l i o</span> -->
-            <span class="slim1">UX Designer @ <strong>frog</strong></span>
+            <span class="text-secondary">Larsson</span><br>
+            <span class="slim1">Senior UX Designer at Volvo Group</span>
         </h1>
-        <!-- <h2 class="sm-heading">
-            <span class="text-third">UX Designer @ frog</span><br>
-        </h2> -->
-        <h2 class="sm-heading">
-            <span class="text-third">#Portfolio #UX-Design #interactiondesign #Figma #Sketch</span>
-        </h2>
+        <ul class="tags" aria-label="Keywords">
+            <li>#DesignSystems</li>
+            <li>#ProductDesign</li>
+            <li>#InteractionDesign</li>
+            <li>#Figma</li>
+        </ul>
         <div class="icons">
-            <a href="https://www.linkedin.com/in/marcus-larsson-81b92a154/">
-                <i class="fab fa-linkedin fa-3x"></i>
+            <a href="https://www.linkedin.com/in/marcus-larsson-81b92a154/" aria-label="LinkedIn">
+                <svg viewBox="24 24 208 208" aria-hidden="true" focusable="false">
+                    <path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/>
+                </svg>
             </a>
-            <a href="mailto:marcus.larsson@frogdesign.com">
-                <i class="fas fa-envelope fa-3x"></i>
+            <a href="contact.html" aria-label="Contact by email">
+                <svg viewBox="24 24 208 208" aria-hidden="true" focusable="false">
+                    <path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/>
+                </svg>
             </a>
         </div>
     </main>
