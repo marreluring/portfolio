@@ -239,6 +239,27 @@ main {
       width: 100%;
     }
 
+    blockquote {
+      margin: 1.5rem 0 2rem;
+      padding-left: 1rem;
+      border-left: 3px solid lightcoral;
+
+      p {
+        margin-bottom: 0.5rem;
+        font-style: italic;
+      }
+
+      .source {
+        font-size: 0.9rem;
+        font-style: normal;
+
+        a {
+          color: darken($secondary-color, 30);
+          text-decoration: underline;
+        }
+      }
+    }
+
     img {
       display: block;
       width: 100%;
