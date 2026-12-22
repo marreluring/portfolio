@@ -49,16 +49,19 @@
   }
 
   main#contact {
-    padding: 0;
-
     .lg-heading {
       margin-top: 10vh;
       font-size: 4rem;
       padding: 0 1rem;
     }
 
-    .contact-icons {
-      max-height: 75px;
+    .intro,
+    .contact-cards {
+      padding: 0 1rem;
+    }
+
+    .intro {
+      font-size: 1.1rem;
     }
   }
 

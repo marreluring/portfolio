@@ -514,40 +514,59 @@ body:has(dialog[open]) {
 }
 
 // CONTACT
+main#contact {
+  max-width: 1200px;
+  margin: 0 auto;
 
-.boxes {
-  display: block;
-  align-items: center;
-  margin-top: 1rem;
+  .intro {
+    max-width: 46rem;
+    margin: 0 0 2rem;
+    font-size: 1.25rem;
+    font-weight: 300;
+  }
 
-  div {
-    font-size: 2rem;
-    margin-bottom: 0.5rem;
-    line-height: 0;
+  .contact-cards {
+    max-width: 48rem;
 
-    .fab,
-    .fas {
-      color: $secondary-color;
-      font-size: 2.5rem;
-      padding: 2rem;
+    .card {
+      color: #fff;
+      transition: border-color 0.2s ease, background 0.2s ease;
+
+      svg {
+        display: block;
+        width: 2.5rem;
+        height: 2.5rem;
+        margin-bottom: 1.25rem;
+        fill: $secondary-color;
+      }
+
+      h2 {
+        margin: 0 0 0.5rem;
+        font-size: 1.25rem;
+        font-weight: 400;
+        line-height: 1.4;
+      }
+
+      p {
+        overflow-wrap: anywhere;
+      }
+
+      &:hover,
+      &:focus-visible {
+        border-color: rgba($secondary-color, 0.6);
+        background: rgba(0, 0, 0, 0.4);
+
+        .card-link {
+          text-decoration: underline;
+          text-underline-offset: 3px;
+        }
+      }
+
+      &:focus-visible {
+        outline: 3px solid $secondary-color;
+        outline-offset: 2px;
+      }
     }
-  }
-}
-
-.contact-icons {
-  font-weight: 200;
-  color: $third-color;
-  @include easeOut;
-
-  .eller {
-    //margin: 2.5rem 0 2rem 2rem;
-    font-size: 2rem;
-  }
-
-  a,
-  i {
-    //margin-left: 3rem;
-    font-size: 2rem;
   }
 }
 
