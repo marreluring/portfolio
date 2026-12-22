@@ -4,17 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://code.jquery.com; style-src 'self' 'unsafe-inline' https://use.fontawesome.com; font-src https://use.fontawesome.com; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://use.fontawesome.com; font-src https://use.fontawesome.com; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="description" content="Selected UX and interaction design projects by Marcus Larsson.">
     <link rel="stylesheet" href="./css/main.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
         integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
-
-    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
-
     <title>Projects | Marcus</title>
 </head>
 
@@ -36,7 +31,7 @@
                         Home
                     </a>
                 </li>
-                <li class="nav-item ">
+                <li class="nav-item">
                     <a href="about.html" class="nav-link">
                         About me
                     </a>
@@ -57,312 +52,180 @@
 
     <main id="work">
         <h1 class="lg-heading">
-            <span class="text-secondary">UX- & Interaction Design</span>
+            <span class="text-secondary">UX &amp; Interaction Design</span>
         </h1>
 
         <div class="projects">
 
-            <!-- Scania -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal8">
-                    <img loading="lazy" decoding="async" src="./img/scania/scaniatruck.png" alt="Project" style="background-size: cover;">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal8" class="btn-light">
-                    <strong>Scania</strong>
-                </a>
-                <!-- Modal -->
-                <div class="modal fade" id="myModal8" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Improving Scania's digital driver environment
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered sweco"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p> <br></p>
-                                    <p>
-                                        My current assignment is to improve and redesign Scanias digital work environment. Due to the sensitive nature 
-                                        of the assignment I’m not allowed to mention specifics and the images are their current released platform, but all
-                                        the tools and methods that I’ve learned so far play a role in understanding what design suits the work environment 
-                                        and the users the best.
-                                    </p>
-                                    <img loading="lazy" decoding="async" src="./img/scania/scaniaintruck.png" alt="">
-                                    <br>
-                                    <img loading="lazy" decoding="async" src="./img/scania/scaniaintruckwide.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type=" button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="scania" aria-label="Open Scania project">
+                    <img loading="lazy" decoding="async" src="./img/scania/scaniatruck.png" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="scania"><strong>Scania</strong></button>
+                <dialog id="scania" aria-labelledby="scania-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="scania-title" class="modal-title">Improving Scania's digital driver environment</h2>
+                    <p>
+                        I'm redesigning Scania's digital work environment. The assignment is sensitive, so I can't
+                        share specifics, and the images show the platform as currently released. Everything I've
+                        learned so far goes into finding the design that suits the work environment and its users.
+                    </p>
+                    <img loading="lazy" decoding="async" class="medium" src="./img/scania/scaniaintruck.png" alt="Scania's current in-truck interface">
+                    <img loading="lazy" decoding="async" class="medium" src="./img/scania/scaniaintruckwide.jpg" alt="Scania's current in-truck interface, wide view">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
-            </div>
-            <!-- SWECO -->
-            <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModalP">
-                    <img loading="lazy" decoding="async" src="./img/sweco/swecothumb.jpg" alt="Project" style="background-size: cover;">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModalP" class="btn-light">
-                    <strong><i class="far fa-file-pdf" style="margin-right: 0.5rem;"></i>Sweco Project</strong>
-                </a>
-                <!-- Modal -->
-                <div class="modal fade" id="myModalP" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Master Thesis at SWECO Position AB
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered sweco"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p> <br></p>
-                                    <p>
-                                        Together with Sweco Position, we laid the ground for a completely new product. The product allowed users to work on 
-                                        otherwise tedious 3D-model tasks in new ways on site using multiple devicesand transitioning between these.
-                                        <br><br>
-                                        In Swedish: <br>
-                                        Tillsammans med Sweco lades grunden för en helt ny produkt. Arbetet inkluderade användarstudier, 
-                                        innehållsanalyser, wireframes och prototyper. Dessa utvärderades löpande under arbetets gång genom intervjuer, 
-                                        formulär och verktyg som "Cross Platform Usability Scale" och "Seamless transition scale" då produkten både sträckte 
-                                        sig över mobila och stationära enheter. <br> Detta krävde liknande look and feel för sömlösa övergångar och grundlig 
-                                        ideation av olika interaktionstekniker för att jämföra traditionella och originell interaktion.
-                                    </p>
-                                    <p>
-                                        Nedan följer ett utdrag av Mobile-skärmarna.
-                                    </p>
-                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco1.png" alt="">
-                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco2.png" alt="">
-                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco3.png" alt="">
-                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco4.png" alt="">
-                                    <p>
-                                        Nedan följer ett utdrag av desktop-skärmarna.
-                                    </p>
-                                    <img loading="lazy" decoding="async" src="./img/sweco/swecodesktop1.png" alt="">
-                                    <img loading="lazy" decoding="async" src="./img/sweco/swecodesktop2.png" alt="">
-                                    <img loading="lazy" decoding="async" src="./img/sweco/swecodesktop3.png" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a href="https://drive.google.com/file/d/1I-vH_oMTTwFhc8Ud-sIe1mdjHIB1dIo_/view?usp=sharing"
-                                    target="_blank" rel="noopener noreferrer" type="button" class="btn btn-light" style="
-                                        margin-right: 0.5rem; 
-                                        background-color: lightcoral;">
-                                    <i class="far fa-file-pdf" style="margin-right: 0.5rem;""></i>Master Thesis
-                                </a>
-                                <a type=" button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                </dialog>
             </div>
 
-            <!-- AH -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal5">
-                    <img loading="lazy" decoding="async" src="./img/ah/ahlogo.png" alt="Project" style="background-size: cover;">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal5" class="btn-light">
-                    <strong>Adventure Hero</strong>
-                </a>
-                <!-- Modal -->
-                <div class="modal fade" id="myModal5" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Adventure Hero
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered sweco"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p>
-                                        Adventure Hero is an e-commerce platform where users can book and pay for activities. 
-                                    </p>
-                                    <br>
-                                    <p>
-                                        The work mainly consisted of gathering user needs for service and product design. 
-                                        I constructed mock-ups and wireframes for enabling usability testing and evaluation for 
-                                        insight into what direction to take the product. This was combined with a large portion 
-                                        of development in React with Typescript.
-                                    </p>
-                                    <img loading="lazy" decoding="async" src="./img/ah/ahbanner.png" alt="">
-                                    <img loading="lazy" decoding="async" src="./img/ah/ahcontent.png" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a href="https://drive.google.com/file/d/1I-vH_oMTTwFhc8Ud-sIe1mdjHIB1dIo_/view?usp=sharing"
-                                    target="_blank" rel="noopener noreferrer" type="button" class="btn btn-light" style="
-                                        margin-right: 0.5rem; 
-                                        background-color: lightcoral;">
-                                    <i class="far fa-file-pdf" style="margin-right: 0.5rem;""></i>Master Thesis
-                                </a>
-                                <a type=" button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="sweco" aria-label="Open Sweco project">
+                    <img loading="lazy" decoding="async" src="./img/sweco/swecothumb.jpg" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="sweco"><strong><i class="far fa-file-pdf" aria-hidden="true"></i>Sweco Project</strong></button>
+                <dialog id="sweco" aria-labelledby="sweco-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="sweco-title" class="modal-title">Master Thesis at SWECO Position AB</h2>
+                    <p>
+                        Together with Sweco Position, we laid the ground for a new product. It let users work on
+                        otherwise tedious 3D-model tasks in new ways on site, using multiple devices and moving
+                        between them.
+                    </p>
+                    <p>
+                        The work included user studies, content analysis, wireframes and prototypes. These were
+                        evaluated throughout with interviews, questionnaires and tools such as the Cross Platform
+                        Usability Scale and the Seamless Transition Scale, since the product spanned mobile and
+                        desktop. Seamless transitions required a similar look and feel across devices, and thorough
+                        ideation of interaction techniques to compare traditional and original interaction.
+                    </p>
+                    <p>An excerpt of the mobile screens:</p>
+                    <img loading="lazy" decoding="async" class="medium" src="./img/sweco/sweco1.png" alt="Sweco mobile screen 1">
+                    <img loading="lazy" decoding="async" class="medium" src="./img/sweco/sweco2.png" alt="Sweco mobile screen 2">
+                    <img loading="lazy" decoding="async" class="medium" src="./img/sweco/sweco3.png" alt="Sweco mobile screen 3">
+                    <img loading="lazy" decoding="async" class="medium" src="./img/sweco/sweco4.png" alt="Sweco mobile screen 4">
+                    <p>An excerpt of the desktop screens:</p>
+                    <img loading="lazy" decoding="async" class="medium" src="./img/sweco/swecodesktop1.png" alt="Sweco desktop screen 1">
+                    <img loading="lazy" decoding="async" class="medium" src="./img/sweco/swecodesktop2.png" alt="Sweco desktop screen 2">
+                    <img loading="lazy" decoding="async" class="medium" src="./img/sweco/swecodesktop3.png" alt="Sweco desktop screen 3">
+                    <div class="modal-footer">
+                        <a href="https://drive.google.com/file/d/1I-vH_oMTTwFhc8Ud-sIe1mdjHIB1dIo_/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-light btn-doc">
+                            <i class="far fa-file-pdf" aria-hidden="true"></i>Master Thesis
+                        </a>
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
-            
-
-
-
-            <!-- CYBORG BOX -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModalA">
-                    <img loading="lazy" decoding="async" src="./img/cyborgbox/cyborgboxthumb.jpg" alt="Project" style="background-size: cover;">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModalA" class="btn-light">
-                    <strong><i class="far fa-file-pdf" style="margin-right: 0.5rem;"></i>Cyborg Box</strong>
-                </a>
-                <!-- Modal -->
-                <div class="modal fade" id="myModalA" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    The CYBORG BOX
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p> <br></p>
-                                    <img loading="lazy" decoding="async" src="./img/cyborgbox/4.jpg" alt="">
-                                    <p>
-                                        Detta projektet var riktat till de yngsta tonåringarna. Projektet bestod av en
-                                        labyrinth som deltagarna fick navigera sig igenom blinda. Istället fick de
-                                        navigera med hjälp av en ultraljudssensor-riggad hjälm och vibrationsmotorer.
-                                        Tanken var att man skulle känna på byta ut ett sinne för ett annat förstärkt
-                                        sinne. Projektet ställdes ut på Universum som en del i ett skolprojekt där det
-                                        var mycket uppskattat. Det ställdes även senare ut på AHA-festivalen. <br><br>
-                                        Vi inrättade fokus-grupper med målgruppen, det blev flera prototyper och
-                                        iterationer genom projektet. Runt 250 besökare tog sig igenom labyrinten totalt.
-                                    </p>
-                                    <img loading="lazy" decoding="async" src="./img/cyborgbox/3.jpg" alt="">
-                                    <p>
-                                        Hjälmen med sensorer och vibrationsmotorer. Ultraljudsensorerna sticker ut på
-                                        sidorna, och på insidan hanterade en Arduino dessa med hjälp av en powerbank.
-                                    </p>
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/cyborgbox/2.jpg" alt="">
-                                    <p>
-                                        Labyrinten hade green-screens på insidan vilken strömmades ut till en tv-skärm
-                                        så åskådarna kunde se sina kompisar vandra runt i blindo.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a href="https://drive.google.com/file/d/1fCgh5kA8uhVDg9j22tXgrWjp9IUjxSPz/view?usp=sharing"
-                                    target="_blank" rel="noopener noreferrer" type="button" class="btn btn-light" style="
-                                        margin-right: 0.5rem; 
-                                        background-color: lightcoral;">
-                                    <i class="far fa-file-pdf" style="margin-right: 0.5rem;""></i>Project Report
-                                </a>
-                                <a type=" button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="ah" aria-label="Open Adventure Hero project">
+                    <img loading="lazy" decoding="async" src="./img/ah/ahlogo.png" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="ah"><strong>Adventure Hero</strong></button>
+                <dialog id="ah" aria-labelledby="ah-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="ah-title" class="modal-title">Adventure Hero</h2>
+                    <p>Adventure Hero is an e-commerce platform where users book and pay for activities.</p>
+                    <p>
+                        My work was mainly gathering user needs for service and product design. I built mock-ups and
+                        wireframes for usability testing and evaluation, which showed which direction to take the
+                        product. A large part of the work was also development in React with TypeScript.
+                    </p>
+                    <img loading="lazy" decoding="async" class="medium" src="./img/ah/ahbanner.png" alt="Adventure Hero start page banner">
+                    <img loading="lazy" decoding="async" class="medium" src="./img/ah/ahcontent.png" alt="Adventure Hero content page">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
-
-
-            <!-- ROOMBOOK -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal2">
-                    <img loading="lazy" decoding="async" src="./img/jobs/schthumb.jpg" alt="Project">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal2" class="btn-light">
-                    <strong>Schedule App</strong>
-                </a>
-                <!-- Modal -->
-                <div class="modal fade" id="myModal2" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Schemaläggningsapplikation (Desktop)
-                                </h2>
-                                <!-- Image section -->
-                                <p>
-                                    Mockup på ett komplett och utvärderat på runt 35 skärmar för ett
-                                    schemaläggningssystem för rumsbokning och granskning av utrustning. Riktat till
-                                    både lärare och studenter på Chalmers.
-                                </p>
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook1.png">
-                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook2.png">
-                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook3.png">
-                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook4.png">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type="button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="cyborgbox" aria-label="Open Cyborg Box project">
+                    <img loading="lazy" decoding="async" src="./img/cyborgbox/cyborgboxthumb.jpg" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="cyborgbox"><strong><i class="far fa-file-pdf" aria-hidden="true"></i>Cyborg Box</strong></button>
+                <dialog id="cyborgbox" aria-labelledby="cyborgbox-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="cyborgbox-title" class="modal-title">The Cyborg Box</h2>
+                    <img loading="lazy" decoding="async" src="./img/cyborgbox/4.jpg" alt="The Cyborg Box labyrinth">
+                    <p>
+                        This project was aimed at young teenagers. Participants navigated a labyrinth blindfolded,
+                        using a helmet rigged with ultrasonic sensors and vibration motors instead of sight. The idea
+                        was to swap one sense for another, enhanced one. It was exhibited at Universum as part of a
+                        school project, where it was well received, and later at the AHA festival.
+                    </p>
+                    <p>
+                        We ran focus groups with the target audience and went through several prototypes and
+                        iterations. Around 250 visitors made it through the labyrinth.
+                    </p>
+                    <img loading="lazy" decoding="async" src="./img/cyborgbox/3.jpg" alt="The helmet with sensors and vibration motors">
+                    <p>
+                        The helmet with sensors and vibration motors. The ultrasonic sensors stick out at the sides,
+                        and inside, an Arduino handled them, powered by a power bank.
+                    </p>
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/cyborgbox/2.jpg" alt="Participant inside the labyrinth">
+                    <p>
+                        The inside of the labyrinth had green screens and was streamed to a TV, so spectators could
+                        watch their friends wander around blind.
+                    </p>
+                    <div class="modal-footer">
+                        <a href="https://drive.google.com/file/d/1fCgh5kA8uhVDg9j22tXgrWjp9IUjxSPz/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-light btn-doc">
+                            <i class="far fa-file-pdf" aria-hidden="true"></i>Project Report
+                        </a>
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
-
-            <!-- DECEPTION -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal1">
-                    <img loading="lazy" decoding="async" src="./img/jobs/deceptionthumb.png" alt="Project">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal1" class="btn-light">
-                    <strong>Deception Game</strong>
-                </a>
-                <!-- Modal -->
-                <div class="modal fade" id="myModal1" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Deception: Murder in Hong Kong
-                                </h2>
-                                <!-- Image section -->
-                                <p>
-                                    Uppgiften här är att att digitalisera brädspelet Deception: Murder in Hong
-                                    Kong.
-                                    <br>
-                                    Fokuset här var att kartlägga interaktionsmönster och se hur en användare spelade spelet.
-                                    Spelets olika delar digitaliserades sedan, någonting som behövde utvärderas för se så att kraven uppfylldes. <br>
-                                    Nedan följer ett utdrag av projektets skärmar.
-                                </p>
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D1.png">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D2.png">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D3.png">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D4.png">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D5.png">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D6.png">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type="button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="schedule" aria-label="Open Schedule App project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/schthumb.jpg" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="schedule"><strong>Schedule App</strong></button>
+                <dialog id="schedule" aria-labelledby="schedule-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="schedule-title" class="modal-title">Scheduling application (desktop)</h2>
+                    <p>
+                        A complete, evaluated mockup of about 35 screens for a scheduling system covering room
+                        booking and equipment review, aimed at teachers and students at Chalmers.
+                    </p>
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook1.png" alt="Schedule app screen 1">
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook2.png" alt="Schedule app screen 2">
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook3.png" alt="Schedule app screen 3">
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook4.png" alt="Schedule app screen 4">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
+            <div class="item">
+                <button type="button" class="thumb" data-open="deception" aria-label="Open Deception Game project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/deceptionthumb.png" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="deception"><strong>Deception Game</strong></button>
+                <dialog id="deception" aria-labelledby="deception-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="deception-title" class="modal-title">Deception: Murder in Hong Kong</h2>
+                    <p>
+                        The task was to digitalise the board game Deception: Murder in Hong Kong. The focus was on
+                        mapping interaction patterns and seeing how a user plays the game. The game's parts were then
+                        digitalised and evaluated against the requirements. An excerpt of the project's screens:
+                    </p>
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D1.png" alt="Deception game screen 1">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D2.png" alt="Deception game screen 2">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D3.png" alt="Deception game screen 3">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D4.png" alt="Deception game screen 4">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D5.png" alt="Deception game screen 5">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D6.png" alt="Deception game screen 6">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
+                    </div>
+                </dialog>
+            </div>
 
-            
         </div>
-
-
 
         <h1 class="lg-heading">
             <span class="text-secondary">User Interface Mockups</span>
@@ -370,226 +233,110 @@
 
         <div class="projects">
 
-
-            <!-- APPROVED-->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal4">
-                    <img loading="lazy" decoding="async" src="./img/jobs/approvedthumb.png" alt="Project">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal4" class="btn-light">
-                    <strong>Mer info.</strong>
-                </a>
-
-                <div class="modal fade" id="myModal4" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Approved (App)
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p>
-                                        Min visualisering av en kollegas app-idé.
-                                    </p>
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/APP1.png" alt="">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/APP2.png" alt="">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/APP3.png" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type="button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="approved" aria-label="Open Approved project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/approvedthumb.png" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="approved"><strong>Approved</strong></button>
+                <dialog id="approved" aria-labelledby="approved-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="approved-title" class="modal-title">Approved (app)</h2>
+                    <p>My visualisation of a colleague's app idea.</p>
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/APP1.png" alt="Approved app screen 1">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/APP2.png" alt="Approved app screen 2">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/APP3.png" alt="Approved app screen 3">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
-            <!-- DUX -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal9">
-                    <img loading="lazy" decoding="async" src="./img/jobs/DUXthumb.png" alt="Project">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal9" class="btn-light">
-                    <strong>Mer info.</strong>
-                </a>
-                <!-- Modal -->
-                <div class="modal fade" id="myModal9" role="dialog">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal header">header</div>
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Designing User Experiences (App)
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p>
-                                        Examinerande universitetsprojekt där jag valde att designa en spekulativ app,
-                                        från en apokalyptisk framtid där smart home robotar vänt sig mot människorna á
-                                        la Terminator.
-                                    </p>
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/DUX1.png" alt="">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/DUX2.png" alt="">
-                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/DUX3.png" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type="button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="dux" aria-label="Open Designing User Experiences project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/DUXthumb.png" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="dux"><strong>Designing User Experiences</strong></button>
+                <dialog id="dux" aria-labelledby="dux-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="dux-title" class="modal-title">Designing User Experiences (app)</h2>
+                    <p>
+                        A graded university project in which I designed a speculative app set in an apocalyptic
+                        future where smart home robots have turned on humans, à la Terminator.
+                    </p>
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/DUX1.png" alt="Speculative app screen 1">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/DUX2.png" alt="Speculative app screen 2">
+                    <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/DUX3.png" alt="Speculative app screen 3">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
-            <!-- INFO VIS EDUSWE -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal3">
-                    <img loading="lazy" decoding="async" src="./img/jobs/eduswethumb.png" alt="Project">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal3" class="btn-light">
-                    <strong>Mer info.</strong>
-                </a>
-
-                <div class="modal fade" id="myModal3" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Education on Sweden (Desktop)
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p>
-                                        Min omdesign av en hemsida vars syfte är att illustrera Sveriges
-                                        utbildningsnivåer och ett sätt att interagera med dessa. Statistik från SCB användes 
-                                        för att korrelera utbildningsnivå med inkomst. Vilket sedan representerades med hjälp av färg i Sveriges olika län
-                                        Gränssnittet är en omarbetning från en föråldrad version.
-                                    </p>
-                                    <img loading="lazy" decoding="async" src="./img/jobs/eduswefull2.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type="button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="eduswe" aria-label="Open Education on Sweden project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/eduswethumb.png" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="eduswe"><strong>Education on Sweden</strong></button>
+                <dialog id="eduswe" aria-labelledby="eduswe-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="eduswe-title" class="modal-title">Education on Sweden (desktop)</h2>
+                    <p>
+                        My redesign of a website that illustrates education levels in Sweden and lets users interact
+                        with them. Statistics from SCB were used to correlate education level with income, shown by
+                        colour across Sweden's counties. The interface is a rework of an outdated version.
+                    </p>
+                    <img loading="lazy" decoding="async" src="./img/jobs/eduswefull2.jpg" alt="Education on Sweden map interface">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
-
-            <!-- Weather -->
             <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal6">
-                    <img loading="lazy" decoding="async" src="./img/jobs/waetherpagethumb.jpg" alt="Project">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal6" class="btn-light">
-                    <strong>Mer info.</strong>
-                </a>
-
-                <div class="modal fade" id="myModal6" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Weather.app
-                                </h2>
-                                <!-- Image section -->
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <img loading="lazy" decoding="async" src="./img/jobs/weatherpagefull.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type="button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
+                <button type="button" class="thumb" data-open="weather" aria-label="Open Weather.app project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/waetherpagethumb.jpg" alt="">
+                </button>
+                <button type="button" class="btn-light" data-open="weather"><strong>Weather.app</strong></button>
+                <dialog id="weather" aria-labelledby="weather-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="weather-title" class="modal-title">Weather.app</h2>
+                    <img loading="lazy" decoding="async" src="./img/jobs/weatherpagefull.jpg" alt="Weather.app interface">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
-                </div>
+                </dialog>
             </div>
 
-
-            <!-- Chat deck -->
-            <!-- <div class="item">
-                <a type="button" data-toggle="modal" data-target="#myModal7">
-                    <img loading="lazy" decoding="async" src="./img/jobs/chatdeckthumb.jpg" alt="Project">
-                </a>
-                <a type="button" data-toggle="modal" data-target="#myModal7" class="btn-light">
-                    <strong>Mer info.</strong>
-                </a>
-
-                <div class="modal fade" id="myModal7" role="dialog">
-                    <div class="modal-dialog  modal-lg">
-                        <div class="modal-content" style="background-color: #f5f5f5;">
-                            <div class="modal-body">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h2 class="modal-title">
-                                    Chat Deck prototype (iPad App)
-                                </h2>
-
-                                <div class="centered"
-                                    style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <p>
-                                        Mockup av en chat deck app till iPad.
-                                    </p>
-                                    <img loading="lazy" decoding="async" src="./img/jobs/chatdeckfull.png" alt="">
-                                </div>
-                            </div>
-                            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
-                                <a type="button" class="btn btn-light" data-dismiss="modal">Stäng</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> -->
         </div>
 
         <h1 class="lg-heading">
-            <span class="text-secondary">Musik</span>
+            <span class="text-secondary">Music</span>
         </h1>
 
         <div class="projects">
             <div class="item">
-                <a href="#!">
-                    <img loading="lazy" decoding="async" src="./img/logos/kaploralogo.jpg" alt="Project" class="music">
-                </a>
+                <img loading="lazy" decoding="async" src="./img/logos/kaploralogo.jpg" alt="Kaplora" class="music">
                 <a href="https://open.spotify.com/album/5G0pR91Gi5p26wAcrOUwgY" class="btn-light spotify">
-                    <i class="fab fa-spotify"></i> Listen on Spotify
+                    <i class="fab fa-spotify" aria-hidden="true"></i> Listen on Spotify
                 </a>
-                <!--<a href="#!" class="btn-dark">  Github
-                    <i class="fab fa-github"></i>
-                </a>-->
-
             </div>
             <div class="item">
-                <a href="#!">
-                    <img loading="lazy" decoding="async" src="./img/logos/rojlogo.jpg" alt="Project" class="music">
-                </a>
+                <img loading="lazy" decoding="async" src="./img/logos/rojlogo.jpg" alt="Roj" class="music">
                 <a href="https://open.spotify.com/artist/0mFiDKvozGWYRiivuVfNMd?si=tf8me7LYQh-QPB7qaHJvwg"
                     class="btn-light spotify">
-                    <i class="fab fa-spotify"></i> Listen on Spotify
+                    <i class="fab fa-spotify" aria-hidden="true"></i> Listen on Spotify
                 </a>
-                <!--<a href="#!" class="btn-dark">  Github
-                    <i class="fab fa-github"></i>
-                </a>-->
             </div>
         </div>
 
     </main>
 
     <footer id="main-footer">
-        Marcus Larsson &copy; 2021
+        Marcus Larsson &copy; 2021&ndash;2026
     </footer>
 
     <script src="js/main.js"></script>
-    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <script src="js/dialogs.js"></script>
 </body>
 
 </html>
