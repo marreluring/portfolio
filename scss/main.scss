@@ -236,7 +236,7 @@ main#work {
   .item {
     position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 8px;
     background: rgba(0, 0, 0, 0.3);
@@ -258,7 +258,7 @@ main#work {
 
   .thumb {
     position: relative;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 16 / 9;
     border-radius: 7px 0 0 7px;
     background: #1a161a;
     overflow: hidden;
