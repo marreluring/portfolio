@@ -17,7 +17,8 @@ $ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
   main#contact .intro,
-  main#contact .contact-cards {
+  main#contact .contact-cards,
+  main#about .portrait-photo {
     animation: rise 0.7s $ease-out 0.15s backwards;
   }
 
