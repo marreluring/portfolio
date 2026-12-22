@@ -73,22 +73,22 @@ main {
   .tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 0.25rem 1.5rem;
     margin: 0 0 2rem;
     padding: 0;
     list-style: none;
 
     li {
-      padding: 0.15rem 0.9rem;
-      border: 1px solid rgba(#fff, 0.16);
-      border-radius: 999px;
-      background: rgba(#fff, 0.06);
       color: $third-color;
-      font-size: 0.95rem;
+      font-size: 1.15rem;
       font-weight: 300;
-      line-height: 1.7;
-      -webkit-backdrop-filter: blur(6px);
-      backdrop-filter: blur(6px);
+      letter-spacing: 0.01em;
+
+      span {
+        margin-right: 0.05em;
+        color: $secondary-color;
+        font-weight: 400;
+      }
     }
   }
 
