@@ -22,6 +22,7 @@ $ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
   .projects .item,
+  main#about .principles .card,
   main#about .education .card {
     animation: rise 0.7s $ease-out backwards;
     animation-delay: calc(0.15s + var(--i, 8) * 70ms);
@@ -29,8 +30,20 @@ $ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
 
   @for $i from 1 through 10 {
     .projects .item:nth-child(#{$i}),
+    main#about .principles .card:nth-child(#{$i}),
     main#about .education .card:nth-child(#{$i}) {
       --i: #{$i - 1};
+    }
+  }
+
+  // Rows are tall, so they reveal as they scroll into view instead of all at once on load.
+  @supports (animation-timeline: view()) {
+    .projects .item {
+      animation: rise linear both;
+      animation-duration: auto;
+      animation-delay: 0s;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
     }
   }
 
