@@ -14,7 +14,7 @@
   "dependencies": {},
   "devDependencies": {
     "gh-pages": "^6.3.0",
-    "sass": "^1.83.0"
+    "sass": "^2.2.0"
   },
   "repository": {
     "type": "git",
