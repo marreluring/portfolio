@@ -4,14 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://code.jquery.com; style-src 'self' 'unsafe-inline' https://use.fontawesome.com; font-src https://use.fontawesome.com; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Selected UX and interaction design projects by Marcus Larsson.">
     <link rel="stylesheet" href="./css/main.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
         integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
 
-    <!-- Test  -->
-    <link rel="stylesheet" href="bootstrap/css/bootstrap.css" .css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
     <title>Projects | Marcus</title>
 </head>
@@ -63,7 +65,7 @@
             <!-- Scania -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal8">
-                    <img src="./img/scania/scaniatruck.png" alt="Project" style="background-size: cover;">
+                    <img loading="lazy" decoding="async" src="./img/scania/scaniatruck.png" alt="Project" style="background-size: cover;">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal8" class="btn-light">
                     <strong>Scania</strong>
@@ -87,9 +89,9 @@
                                         the tools and methods that I’ve learned so far play a role in understanding what design suits the work environment 
                                         and the users the best.
                                     </p>
-                                    <img src="./img/scania/scaniaintruck.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/scania/scaniaintruck.png" alt="">
                                     <br>
-                                    <img src="./img/scania/scaniaintruckwide.jpg" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/scania/scaniaintruckwide.jpg" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -102,7 +104,7 @@
             <!-- SWECO -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModalP">
-                    <img src="./img/sweco/swecothumb.jpg" alt="Project" style="background-size: cover;">
+                    <img loading="lazy" decoding="async" src="./img/sweco/swecothumb.jpg" alt="Project" style="background-size: cover;">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModalP" class="btn-light">
                     <strong><i class="far fa-file-pdf" style="margin-right: 0.5rem;"></i>Sweco Project</strong>
@@ -134,21 +136,21 @@
                                     <p>
                                         Nedan följer ett utdrag av Mobile-skärmarna.
                                     </p>
-                                    <img src="./img/sweco/sweco1.png" alt="">
-                                    <img src="./img/sweco/sweco2.png" alt="">
-                                    <img src="./img/sweco/sweco3.png" alt="">
-                                    <img src="./img/sweco/sweco4.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco1.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco2.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco3.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/sweco/sweco4.png" alt="">
                                     <p>
                                         Nedan följer ett utdrag av desktop-skärmarna.
                                     </p>
-                                    <img src="./img/sweco/swecodesktop1.png" alt="">
-                                    <img src="./img/sweco/swecodesktop2.png" alt="">
-                                    <img src="./img/sweco/swecodesktop3.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/sweco/swecodesktop1.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/sweco/swecodesktop2.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/sweco/swecodesktop3.png" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
                                 <a href="https://drive.google.com/file/d/1I-vH_oMTTwFhc8Ud-sIe1mdjHIB1dIo_/view?usp=sharing"
-                                    target="_blank" type="button" class="btn btn-light" style="
+                                    target="_blank" rel="noopener noreferrer" type="button" class="btn btn-light" style="
                                         margin-right: 0.5rem; 
                                         background-color: lightcoral;">
                                     <i class="far fa-file-pdf" style="margin-right: 0.5rem;""></i>Master Thesis
@@ -163,7 +165,7 @@
             <!-- AH -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal5">
-                    <img src="./img/ah/ahlogo.png" alt="Project" style="background-size: cover;">
+                    <img loading="lazy" decoding="async" src="./img/ah/ahlogo.png" alt="Project" style="background-size: cover;">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal5" class="btn-light">
                     <strong>Adventure Hero</strong>
@@ -190,13 +192,13 @@
                                         insight into what direction to take the product. This was combined with a large portion 
                                         of development in React with Typescript.
                                     </p>
-                                    <img src="./img/ah/ahbanner.png" alt="">
-                                    <img src="./img/ah/ahcontent.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/ah/ahbanner.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/ah/ahcontent.png" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
                                 <a href="https://drive.google.com/file/d/1I-vH_oMTTwFhc8Ud-sIe1mdjHIB1dIo_/view?usp=sharing"
-                                    target="_blank" type="button" class="btn btn-light" style="
+                                    target="_blank" rel="noopener noreferrer" type="button" class="btn btn-light" style="
                                         margin-right: 0.5rem; 
                                         background-color: lightcoral;">
                                     <i class="far fa-file-pdf" style="margin-right: 0.5rem;""></i>Master Thesis
@@ -215,7 +217,7 @@
             <!-- CYBORG BOX -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModalA">
-                    <img src="./img/cyborgbox/cyborgboxthumb.jpg" alt="Project" style="background-size: cover;">
+                    <img loading="lazy" decoding="async" src="./img/cyborgbox/cyborgboxthumb.jpg" alt="Project" style="background-size: cover;">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModalA" class="btn-light">
                     <strong><i class="far fa-file-pdf" style="margin-right: 0.5rem;"></i>Cyborg Box</strong>
@@ -233,7 +235,7 @@
                                 <div class="centered"
                                     style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
                                     <p> <br></p>
-                                    <img src="./img/cyborgbox/4.jpg" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/cyborgbox/4.jpg" alt="">
                                     <p>
                                         Detta projektet var riktat till de yngsta tonåringarna. Projektet bestod av en
                                         labyrinth som deltagarna fick navigera sig igenom blinda. Istället fick de
@@ -244,12 +246,12 @@
                                         Vi inrättade fokus-grupper med målgruppen, det blev flera prototyper och
                                         iterationer genom projektet. Runt 250 besökare tog sig igenom labyrinten totalt.
                                     </p>
-                                    <img src="./img/cyborgbox/3.jpg" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/cyborgbox/3.jpg" alt="">
                                     <p>
                                         Hjälmen med sensorer och vibrationsmotorer. Ultraljudsensorerna sticker ut på
                                         sidorna, och på insidan hanterade en Arduino dessa med hjälp av en powerbank.
                                     </p>
-                                    <img style="max-width: 450px;" src="./img/cyborgbox/2.jpg" alt="">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/cyborgbox/2.jpg" alt="">
                                     <p>
                                         Labyrinten hade green-screens på insidan vilken strömmades ut till en tv-skärm
                                         så åskådarna kunde se sina kompisar vandra runt i blindo.
@@ -258,7 +260,7 @@
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
                                 <a href="https://drive.google.com/file/d/1fCgh5kA8uhVDg9j22tXgrWjp9IUjxSPz/view?usp=sharing"
-                                    target="_blank" type="button" class="btn btn-light" style="
+                                    target="_blank" rel="noopener noreferrer" type="button" class="btn btn-light" style="
                                         margin-right: 0.5rem; 
                                         background-color: lightcoral;">
                                     <i class="far fa-file-pdf" style="margin-right: 0.5rem;""></i>Project Report
@@ -275,7 +277,7 @@
             <!-- ROOMBOOK -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal2">
-                    <img src="./img/jobs/schthumb.jpg" alt="Project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/schthumb.jpg" alt="Project">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal2" class="btn-light">
                     <strong>Schedule App</strong>
@@ -297,10 +299,10 @@
                                 </p>
                                 <div class="centered"
                                     style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <img src="./img/jobs/roombook1.png">
-                                    <img src="./img/jobs/roombook2.png">
-                                    <img src="./img/jobs/roombook3.png">
-                                    <img src="./img/jobs/roombook4.png">
+                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook1.png">
+                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook2.png">
+                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook3.png">
+                                    <img loading="lazy" decoding="async" src="./img/jobs/roombook4.png">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -315,7 +317,7 @@
             <!-- DECEPTION -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal1">
-                    <img src="./img/jobs/deceptionthumb.png" alt="Project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/deceptionthumb.png" alt="Project">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal1" class="btn-light">
                     <strong>Deception Game</strong>
@@ -340,12 +342,12 @@
                                 </p>
                                 <div class="centered"
                                     style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <img style="max-width: 450px;" src="./img/jobs/D1.png">
-                                    <img style="max-width: 450px;" src="./img/jobs/D2.png">
-                                    <img style="max-width: 450px;" src="./img/jobs/D3.png">
-                                    <img style="max-width: 450px;" src="./img/jobs/D4.png">
-                                    <img style="max-width: 450px;" src="./img/jobs/D5.png">
-                                    <img style="max-width: 450px;" src="./img/jobs/D6.png">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D1.png">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D2.png">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D3.png">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D4.png">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D5.png">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/D6.png">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -372,7 +374,7 @@
             <!-- APPROVED-->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal4">
-                    <img src="./img/jobs/approvedthumb.png" alt="Project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/approvedthumb.png" alt="Project">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal4" class="btn-light">
                     <strong>Mer info.</strong>
@@ -392,9 +394,9 @@
                                     <p>
                                         Min visualisering av en kollegas app-idé.
                                     </p>
-                                    <img style="max-width: 450px;" src="./img/jobs/APP1.png" alt="">
-                                    <img style="max-width: 450px;" src="./img/jobs/APP2.png" alt="">
-                                    <img style="max-width: 450px;" src="./img/jobs/APP3.png" alt="">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/APP1.png" alt="">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/APP2.png" alt="">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/APP3.png" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -408,7 +410,7 @@
             <!-- DUX -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal9">
-                    <img src="./img/jobs/DUXthumb.png" alt="Project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/DUXthumb.png" alt="Project">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal9" class="btn-light">
                     <strong>Mer info.</strong>
@@ -431,9 +433,9 @@
                                         från en apokalyptisk framtid där smart home robotar vänt sig mot människorna á
                                         la Terminator.
                                     </p>
-                                    <img style="max-width: 450px;" src="./img/jobs/DUX1.png" alt="">
-                                    <img style="max-width: 450px;" src="./img/jobs/DUX2.png" alt="">
-                                    <img style="max-width: 450px;" src="./img/jobs/DUX3.png" alt="">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/DUX1.png" alt="">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/DUX2.png" alt="">
+                                    <img loading="lazy" decoding="async" style="max-width: 450px;" src="./img/jobs/DUX3.png" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -447,7 +449,7 @@
             <!-- INFO VIS EDUSWE -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal3">
-                    <img src="./img/jobs/eduswethumb.png" alt="Project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/eduswethumb.png" alt="Project">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal3" class="btn-light">
                     <strong>Mer info.</strong>
@@ -470,7 +472,7 @@
                                         för att korrelera utbildningsnivå med inkomst. Vilket sedan representerades med hjälp av färg i Sveriges olika län
                                         Gränssnittet är en omarbetning från en föråldrad version.
                                     </p>
-                                    <img src="./img/jobs/eduswefull2.jpg" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/jobs/eduswefull2.jpg" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -485,7 +487,7 @@
             <!-- Weather -->
             <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal6">
-                    <img src="./img/jobs/waetherpagethumb.jpg" alt="Project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/waetherpagethumb.jpg" alt="Project">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal6" class="btn-light">
                     <strong>Mer info.</strong>
@@ -502,7 +504,7 @@
                                 <!-- Image section -->
                                 <div class="centered"
                                     style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: 100%;">
-                                    <img src="./img/jobs/weatherpagefull.jpg" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/jobs/weatherpagefull.jpg" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -517,7 +519,7 @@
             <!-- Chat deck -->
             <!-- <div class="item">
                 <a type="button" data-toggle="modal" data-target="#myModal7">
-                    <img src="./img/jobs/chatdeckthumb.jpg" alt="Project">
+                    <img loading="lazy" decoding="async" src="./img/jobs/chatdeckthumb.jpg" alt="Project">
                 </a>
                 <a type="button" data-toggle="modal" data-target="#myModal7" class="btn-light">
                     <strong>Mer info.</strong>
@@ -537,7 +539,7 @@
                                     <p>
                                         Mockup av en chat deck app till iPad.
                                     </p>
-                                    <img src="./img/jobs/chatdeckfull.png" alt="">
+                                    <img loading="lazy" decoding="async" src="./img/jobs/chatdeckfull.png" alt="">
                                 </div>
                             </div>
                             <div class="modal-footer" style="display: flex; justify-content: flex-end;">
@@ -556,7 +558,7 @@
         <div class="projects">
             <div class="item">
                 <a href="#!">
-                    <img src="./img/logos/kaploralogo.jpg" alt="Project" class="music">
+                    <img loading="lazy" decoding="async" src="./img/logos/kaploralogo.jpg" alt="Project" class="music">
                 </a>
                 <a href="https://open.spotify.com/album/5G0pR91Gi5p26wAcrOUwgY" class="btn-light spotify">
                     <i class="fab fa-spotify"></i> Listen on Spotify
@@ -568,7 +570,7 @@
             </div>
             <div class="item">
                 <a href="#!">
-                    <img src="./img/logos/rojlogo.jpg" alt="Project" class="music">
+                    <img loading="lazy" decoding="async" src="./img/logos/rojlogo.jpg" alt="Project" class="music">
                 </a>
                 <a href="https://open.spotify.com/artist/0mFiDKvozGWYRiivuVfNMd?si=tf8me7LYQh-QPB7qaHJvwg"
                     class="btn-light spotify">
