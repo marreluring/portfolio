@@ -1,0 +1,97 @@
+// Motion. Everything here is skipped for visitors who prefer reduced motion.
+$ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  // Page load
+  main#about .lg-heading,
+  main#work .lg-heading,
+  main#contact .lg-heading {
+    animation: rise 0.7s $ease-out backwards;
+  }
+
+  main#contact .intro,
+  main#contact .contact-cards {
+    animation: rise 0.7s $ease-out 0.15s backwards;
+  }
+
+  .projects .item,
+  main#about .education .card {
+    animation: rise 0.7s $ease-out backwards;
+    animation-delay: calc(0.15s + var(--i, 8) * 70ms);
+  }
+
+  @for $i from 1 through 10 {
+    .projects .item:nth-child(#{$i}),
+    main#about .education .card:nth-child(#{$i}) {
+      --i: #{$i - 1};
+    }
+  }
+
+  // Dialog content rises in once the dialog is open. The close button is
+  // the first child and stays put.
+  .projects dialog[open] > :not(:first-child) {
+    animation: rise 0.6s $ease-out backwards;
+    animation-delay: calc(0.25s + var(--n, 12) * 45ms);
+  }
+
+  @for $i from 2 through 14 {
+    .projects dialog > :nth-child(#{$i}) {
+      --n: #{$i - 2};
+    }
+  }
+
+  // With View Transitions the project card morphs into its dialog and back.
+  ::view-transition-group(project) {
+    overflow: clip;
+    border-radius: 14px;
+    animation-duration: 0.55s;
+    animation-timing-function: $ease-out;
+  }
+
+  ::view-transition-group(root) {
+    animation-duration: 0.45s;
+  }
+
+  // Fallback for browsers without View Transitions: fade and lift in and out.
+  html:not(.vt) .projects dialog {
+    opacity: 0;
+    translate: 0 1.5rem;
+    scale: 0.96;
+    transition: opacity 0.35s ease, translate 0.4s $ease-out, scale 0.4s $ease-out,
+      overlay 0.4s allow-discrete, display 0.4s allow-discrete;
+
+    &[open] {
+      opacity: 1;
+      translate: 0 0;
+      scale: 1;
+    }
+
+    &::backdrop {
+      opacity: 0;
+      transition: opacity 0.35s ease, overlay 0.4s allow-discrete, display 0.4s allow-discrete;
+    }
+
+    &[open]::backdrop {
+      opacity: 1;
+    }
+
+    @starting-style {
+      &[open] {
+        opacity: 0;
+        translate: 0 1.5rem;
+        scale: 0.96;
+      }
+
+      &[open]::backdrop {
+        opacity: 0;
+      }
+    }
+  }
+}
