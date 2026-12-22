@@ -150,25 +150,11 @@ main#about {
     }
   }
 
-  .principles,
   .education {
     h2 {
       margin-bottom: 1.5rem;
       color: $third-color;
       font-size: 1.75rem;
-      font-weight: 300;
-    }
-  }
-
-  .principles {
-    h2 {
-      margin-bottom: 0.75rem;
-    }
-
-    .lead {
-      max-width: 46rem;
-      margin: 0 0 1.75rem;
-      font-size: 1.1rem;
       font-weight: 300;
     }
   }
@@ -188,17 +174,6 @@ main#about {
     border-radius: 8px;
     background: rgba(0, 0, 0, 0.3);
     font-weight: 300;
-
-    .seen {
-      margin: auto 0 0;
-      color: $third-color;
-      font-size: 0.9rem;
-
-      &::before {
-        content: "Seen in ";
-        color: rgba(255, 255, 255, 0.5);
-      }
-    }
 
     .logo {
       display: flex;
@@ -249,26 +224,6 @@ main#about {
 main#work {
   max-width: 1200px;
   margin: 0 auto;
-
-  .work-head .lg-heading {
-    margin-bottom: 1rem;
-  }
-
-  .work-intro {
-    max-width: 46rem;
-    margin: 0 0 2.5rem;
-    font-size: 1.25rem;
-    font-weight: 300;
-  }
-
-  .count {
-    margin-left: 0.5rem;
-    color: rgba(255, 255, 255, 0.5);
-    font-size: 0.3em;
-    font-weight: 200;
-    line-height: 1.4;
-    vertical-align: top;
-  }
 }
 
 // Each project is a horizontal row: image on the left, text on the right.
@@ -364,38 +319,12 @@ main#work {
     text-transform: uppercase;
   }
 
-  .index {
-    margin-right: 0.9rem;
-    color: $secondary-color;
-    font-variant-numeric: tabular-nums;
-  }
-
   .summary {
     max-width: 34rem;
     margin: 0;
     color: rgba(255, 255, 255, 0.8);
     font-size: 1.05rem;
     font-weight: 300;
-  }
-
-  .lens {
-    margin: 0.5rem 0 0;
-    padding-top: 1rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    align-self: stretch;
-    color: $third-color;
-    font-size: 0.95rem;
-    font-weight: 400;
-
-    .label {
-      display: block;
-      margin-bottom: 0.15rem;
-      color: $secondary-color;
-      font-size: 0.7rem;
-      font-weight: 400;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
   }
 
   // Music rows are compact and stay horizontal on every screen size.
@@ -620,34 +549,6 @@ main#work {
           color: #000;
           text-decoration: underline;
         }
-      }
-    }
-
-    .lens-note {
-      margin: 0 0 1.75rem;
-      padding: 1.25rem 1.5rem;
-      border: 1px solid rgba($primary-color, 0.16);
-      border-radius: 8px;
-      background: rgba($primary-color, 0.06);
-
-      .label {
-        margin: 0 0 0.25rem;
-        color: rgba($primary-color, 0.75);
-        font-size: 0.7rem;
-        font-weight: 600;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      h3 {
-        margin: 0 0 0.5rem;
-        color: #000;
-        font-size: 1.25rem;
-        font-weight: 600;
-      }
-
-      p:last-child {
-        margin: 0;
       }
     }
 
