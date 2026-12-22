@@ -70,6 +70,12 @@
                         share specifics, and the images show the platform as currently released. Everything I've
                         learned so far goes into finding the design that suits the work environment and its users.
                     </p>
+                    <p>
+                        A truck cab is a demanding place for interaction design. The images show the current set-up,
+                        with an instrument cluster, a central display and controls on the steering wheel and
+                        dashboard. The design has to decide what belongs on a screen and what stays physical, and
+                        keep the driver's glances away from the road short.
+                    </p>
                     <img loading="lazy" decoding="async" class="medium" src="./img/scania/scaniaintruck.png" alt="Scania's current in-truck interface">
                     <img loading="lazy" decoding="async" class="medium" src="./img/scania/scaniaintruckwide.jpg" alt="Scania's current in-truck interface, wide view">
                     <div class="modal-footer">
@@ -97,6 +103,19 @@
                         Usability Scale and the Seamless Transition Scale, since the product spanned mobile and
                         desktop. Seamless transitions required a similar look and feel across devices, and thorough
                         ideation of interaction techniques to compare traditional and original interaction.
+                    </p>
+                    <p>
+                        The product is a viewer for 3D building models. On desktop, users browse spaces by floor in
+                        a list, select them in the model and read or edit metadata such as name, space type and
+                        notes, or add their own data points. The same tasks continue on a phone, where the viewer
+                        and the metadata are split into two tabs.
+                    </p>
+                    <p>
+                        The main challenge was continuity. A user should be able to start on one device, carry on
+                        on another and still recognise the interface and their place in it. Desktop and mobile
+                        therefore share a look and feel, and a "Share my view" flow lets users hand their view over
+                        to one of their own devices or to another person in the project, including by scanning a
+                        barcode.
                     </p>
                     <p>An excerpt of the mobile screens:</p>
                     <img loading="lazy" decoding="async" class="medium" src="./img/sweco/sweco1.png" alt="Sweco mobile screen 1">
@@ -131,6 +150,15 @@
                         wireframes for usability testing and evaluation, which showed which direction to take the
                         product. A large part of the work was also development in React with TypeScript.
                     </p>
+                    <p>
+                        The platform covers a broad catalogue of very different activities, from paintball to
+                        sauna, so finding the right one has to be quick. The front page offers three ways in:
+                        a search with a month picker, category icons (action-packed, climbing, water, air,
+                        excursion, precision, team sports and relaxation), and a map of locations. Activity cards
+                        show group size, tags and a starting price, and providers have their own "Become an
+                        operator" entry point. The interface is in Swedish, with English and German available.
+                        Screens from the platform:
+                    </p>
                     <img loading="lazy" decoding="async" class="medium" src="./img/ah/ahbanner.png" alt="Adventure Hero start page banner">
                     <img loading="lazy" decoding="async" class="medium" src="./img/ah/ahcontent.png" alt="Adventure Hero content page">
                     <div class="modal-footer">
@@ -157,6 +185,12 @@
                     <p>
                         We ran focus groups with the target audience and went through several prototypes and
                         iterations. Around 250 visitors made it through the labyrinth.
+                    </p>
+                    <p>
+                        The ultrasonic sensors measure the distance to nearby walls and the vibration motors turn
+                        it into touch, so participants feel how close the walls are instead of seeing them. With
+                        many different visitors going through, the helmet and the labyrinth also had to hold up
+                        to repeated use.
                     </p>
                     <img loading="lazy" decoding="async" src="./img/cyborgbox/3.jpg" alt="The helmet with sensors and vibration motors">
                     <p>
@@ -190,6 +224,21 @@
                         A complete, evaluated mockup of about 35 screens for a scheduling system covering room
                         booking and equipment review, aimed at teachers and students at Chalmers.
                     </p>
+                    <p>
+                        People look for rooms in two different ways, so the design supports both. A map of the
+                        campuses answers "where can I go right now?": pins show availability, an "Available now"
+                        list shows capacity and walking time, and a room panel shows seats, floor, entrance,
+                        equipment and a time slider before booking. Custom booking answers "I need a room that
+                        fits these requirements on Friday": the user picks purpose, campus, equipment, date, time,
+                        recurrence and group size, sees availability coloured on a calendar, and can ask the system
+                        to suggest a room.
+                    </p>
+                    <p>
+                        The same views cover the surrounding tasks: a schedule that can be filtered by course or
+                        room and subscribed to, and a list of the user's requests. Requests that need approval come
+                        back as approved or denied, with a comment from the reviewer when something is declined.
+                        Screens from the prototype:
+                    </p>
                     <img loading="lazy" decoding="async" src="./img/jobs/roombook1.png" alt="Schedule app screen 1">
                     <img loading="lazy" decoding="async" src="./img/jobs/roombook2.png" alt="Schedule app screen 2">
                     <img loading="lazy" decoding="async" src="./img/jobs/roombook3.png" alt="Schedule app screen 3">
@@ -211,7 +260,20 @@
                     <p>
                         The task was to digitalise the board game Deception: Murder in Hong Kong. The focus was on
                         mapping interaction patterns and seeing how a user plays the game. The game's parts were then
-                        digitalised and evaluated against the requirements. An excerpt of the project's screens:
+                        digitalised and evaluated against the requirements.
+                    </p>
+                    <p>
+                        Deception is a game of hidden information, so the design splits it across devices. Each
+                        player's phone is personal: it is where evidence and means of murder cards are picked, and
+                        where clue cards are sent to the board. The tablet is the shared board, with the clue
+                        categories (cause of death, location, weather, murderer's personality and motive), a scene
+                        tile and a list of solve attempts. Guesses are announced to the whole table, first as
+                        "is making a guess..." and then with the result. Key moments, such as the reversal where
+                        two players must identify the witness before trial, get their own full-screen views.
+                    </p>
+                    <p>
+                        The main challenge was keeping private information on the phones while the board stays
+                        readable for the group. An excerpt of the project's screens:
                     </p>
                     <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D1.png" alt="Deception game screen 1">
                     <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/D2.png" alt="Deception game screen 2">
@@ -241,7 +303,18 @@
                 <dialog id="approved" aria-labelledby="approved-title">
                     <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
                     <h2 id="approved-title" class="modal-title">Approved (app)</h2>
-                    <p>My visualisation of a colleague's app idea.</p>
+                    <p>
+                        My visualisation of a colleague's app idea: an invite-only app where a code is the way in,
+                        and members can invite others with codes of their own.
+                    </p>
+                    <p>
+                        The entry screen is a single field. The Unlock button is red while it is empty and turns
+                        green once a code has been entered, so its state is clear before the user commits. "Look
+                        for a code" opens a map with pins for where to find one. A successful unlock gets a short
+                        confirmation before the welcome screen. Approved members then see who approved them and
+                        whom they have invited, and can ask for more invites. The invite code can be shown or
+                        hidden.
+                    </p>
                     <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/APP1.png" alt="Approved app screen 1">
                     <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/APP2.png" alt="Approved app screen 2">
                     <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/APP3.png" alt="Approved app screen 3">
@@ -262,6 +335,19 @@
                     <p>
                         A graded university project in which I designed a speculative app set in an apocalyptic
                         future where smart home robots have turned on humans, à la Terminator.
+                    </p>
+                    <p>
+                        In speculative design the interface carries the story. The app opens with "If anyone finds
+                        this;" and a quote from someone who wishes they had known where to go before it happened.
+                        The home screen has three actions: an emergency button, a shopping checklist and a map of
+                        locations, with the checklist's progress shown as a bar at the top. The checklists are split
+                        into home, bug-out bag and everyday carry. The map marks places such as bomb shelters, with
+                        address, shelter number and capacity, and water. An instruction screen tells the user to
+                        move all home assistants, phones and other microphones to another location.
+                    </p>
+                    <p>
+                        The design uses desaturated photography, monospaced type and short, direct copy. The
+                        challenge was to make it work as a usable app while still telling the story.
                     </p>
                     <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/DUX1.png" alt="Speculative app screen 1">
                     <img loading="lazy" decoding="async" class="narrow" src="./img/jobs/DUX2.png" alt="Speculative app screen 2">
@@ -285,6 +371,20 @@
                         with them. Statistics from SCB were used to correlate education level with income, shown by
                         colour across Sweden's counties. The interface is a rework of an outdated version.
                     </p>
+                    <p>
+                        The page opens with the claim it sets out to test: that a higher education index goes with a
+                        higher mean yearly income. Income and education each get a map with its own colour scale,
+                        year slider and play button, so change over time can be stepped through or played. A selected
+                        county shows its figures beside the map. For education, an index weighted 1:2:4 across low,
+                        intermediate and high education is shown against the distribution of all regions between
+                        1991 and 2017. "Compare maps" switches between the two views, and a final section explains
+                        the education levels behind the index. The main challenge was keeping 21 counties and 27
+                        years of data readable without overloading the page.
+                    </p>
+                    <p>
+                        The original was created by Henrik Nilsson, Joachim Pihlgren, Marcus Larsson (me), Tommy
+                        Olsson and Victor Norrman.
+                    </p>
                     <img loading="lazy" decoding="async" src="./img/jobs/eduswefull2.jpg" alt="Education on Sweden map interface">
                     <div class="modal-footer">
                         <form method="dialog"><button class="btn btn-light">Close</button></form>
@@ -300,6 +400,15 @@
                 <dialog id="weather" aria-labelledby="weather-title">
                     <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
                     <h2 id="weather-title" class="modal-title">Weather.app</h2>
+                    <p>
+                        A landing page design for weather.app, a lightweight app that shows the weather a week
+                        ahead. The hero states the offer in one line with two actions, Watch video and Try for free.
+                        A three-step strip then explains the product at a glance, and a longer section is there for
+                        visitors who want more detail. The call to action returns in a closing banner. The task was
+                        hierarchy: one message and a clear primary action first, with detail further down. The
+                        navigation includes a language selector and a sign-in button, and the text in the detail
+                        section is placeholder copy.
+                    </p>
                     <img loading="lazy" decoding="async" src="./img/jobs/weatherpagefull.jpg" alt="Weather.app interface">
                     <div class="modal-footer">
                         <form method="dialog"><button class="btn btn-light">Close</button></form>
