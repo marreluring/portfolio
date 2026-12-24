@@ -377,6 +377,91 @@
 
             <div class="item">
                 <div class="thumb">
+                    <img loading="lazy" decoding="async" src="./img/thumbs/deception.jpg" alt="">
+                </div>
+                <div class="info">
+                    <p class="meta">Game</p>
+                    <button type="button" class="btn-light" data-open="deception" aria-haspopup="dialog"><strong>Deception Game</strong></button>
+                    <p class="summary">A digital version of the board game, split between players' phones and a shared tablet.</p>
+                </div>
+                <dialog id="deception" aria-labelledby="deception-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="deception-title" class="modal-title">Deception: Murder in Hong Kong</h2>
+                    <p>
+                        The task was to digitalise the board game Deception: Murder in Hong Kong. The focus was on
+                        mapping interaction patterns and seeing how a user plays the game. The game's parts were then
+                        digitalised and evaluated against the requirements.
+                    </p>
+                    <p>
+                        Deception is a game of hidden information, so the design splits it across devices. Each
+                        player's phone is personal: it is where evidence and means of murder cards are picked, and
+                        where clue cards are sent to the board. The tablet is the shared board, with the clue
+                        categories (cause of death, location, weather, murderer's personality and motive), a scene
+                        tile and a list of solve attempts. Guesses are announced to the whole table, first as
+                        "is making a guess..." and then with the result. Key moments, such as the reversal where
+                        two players must identify the witness before trial, get their own full-screen views.
+                    </p>
+                    <p>
+                        The main challenge was keeping private information on the phones while the board stays
+                        readable for the group. An excerpt of the project's screens:
+                    </p>
+                    <div class="gallery">
+                        <img loading="lazy" decoding="async" src="./img/jobs/D1.png" alt="Deception game screen 1">
+                        <img loading="lazy" decoding="async" src="./img/jobs/D2.png" alt="Deception game screen 2">
+                        <img loading="lazy" decoding="async" src="./img/jobs/D3.png" alt="Deception game screen 3">
+                        <img loading="lazy" decoding="async" src="./img/jobs/D4.png" alt="Deception game screen 4">
+                        <img loading="lazy" decoding="async" src="./img/jobs/D5.png" alt="Deception game screen 5">
+                        <img loading="lazy" decoding="async" src="./img/jobs/D6.png" alt="Deception game screen 6">
+                    </div>
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
+                    </div>
+                </dialog>
+            </div>
+
+            <div class="item">
+                <div class="thumb">
+                    <img loading="lazy" decoding="async" src="./img/thumbs/schedule.jpg" alt="">
+                </div>
+                <div class="info">
+                    <p class="meta">Booking</p>
+                    <button type="button" class="btn-light" data-open="schedule" aria-haspopup="dialog"><strong>Schedule App</strong></button>
+                    <p class="summary">A mockup of about 35 screens for booking rooms and reviewing equipment at Chalmers.</p>
+                </div>
+                <dialog id="schedule" aria-labelledby="schedule-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="schedule-title" class="modal-title">Scheduling application (desktop)</h2>
+                    <p>
+                        A complete, evaluated mockup of about 35 screens for a scheduling system covering room
+                        booking and equipment review, aimed at teachers and students at Chalmers.
+                    </p>
+                    <p>
+                        People look for rooms in two different ways, so the design supports both. A map of the
+                        campuses answers "where can I go right now?": pins show availability, an "Available now"
+                        list shows capacity and walking time, and a room panel shows seats, floor, entrance,
+                        equipment and a time slider before booking. Custom booking answers "I need a room that
+                        fits these requirements on Friday": the user picks purpose, campus, equipment, date, time,
+                        recurrence and group size, sees availability coloured on a calendar, and can ask the system
+                        to suggest a room.
+                    </p>
+                    <p>
+                        The same views cover the surrounding tasks: a schedule that can be filtered by course or
+                        room and subscribed to, and a list of the user's requests. Requests that need approval come
+                        back as approved or denied, with a comment from the reviewer when something is declined.
+                        Screens from the prototype:
+                    </p>
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook1.png" alt="Schedule app screen 1">
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook2.png" alt="Schedule app screen 2">
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook3.png" alt="Schedule app screen 3">
+                    <img loading="lazy" decoding="async" src="./img/jobs/roombook4.png" alt="Schedule app screen 4">
+                    <div class="modal-footer">
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
+                    </div>
+                </dialog>
+            </div>
+
+            <div class="item">
+                <div class="thumb">
                     <img loading="lazy" decoding="async" src="./img/thumbs/approved.jpg" alt="">
                 </div>
                 <div class="info">
@@ -506,92 +591,6 @@
                         section is placeholder copy.
                     </p>
                     <img loading="lazy" decoding="async" src="./img/jobs/weatherpagefull.jpg" alt="Weather.app interface">
-                    <div class="modal-footer">
-                        <form method="dialog"><button class="btn btn-light">Close</button></form>
-                    </div>
-                </dialog>
-            </div>
-
-
-            <div class="item">
-                <div class="thumb">
-                    <img loading="lazy" decoding="async" src="./img/thumbs/schedule.jpg" alt="">
-                </div>
-                <div class="info">
-                    <p class="meta">Booking</p>
-                    <button type="button" class="btn-light" data-open="schedule" aria-haspopup="dialog"><strong>Schedule App</strong></button>
-                    <p class="summary">A mockup of about 35 screens for booking rooms and reviewing equipment at Chalmers.</p>
-                </div>
-                <dialog id="schedule" aria-labelledby="schedule-title">
-                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
-                    <h2 id="schedule-title" class="modal-title">Scheduling application (desktop)</h2>
-                    <p>
-                        A complete, evaluated mockup of about 35 screens for a scheduling system covering room
-                        booking and equipment review, aimed at teachers and students at Chalmers.
-                    </p>
-                    <p>
-                        People look for rooms in two different ways, so the design supports both. A map of the
-                        campuses answers "where can I go right now?": pins show availability, an "Available now"
-                        list shows capacity and walking time, and a room panel shows seats, floor, entrance,
-                        equipment and a time slider before booking. Custom booking answers "I need a room that
-                        fits these requirements on Friday": the user picks purpose, campus, equipment, date, time,
-                        recurrence and group size, sees availability coloured on a calendar, and can ask the system
-                        to suggest a room.
-                    </p>
-                    <p>
-                        The same views cover the surrounding tasks: a schedule that can be filtered by course or
-                        room and subscribed to, and a list of the user's requests. Requests that need approval come
-                        back as approved or denied, with a comment from the reviewer when something is declined.
-                        Screens from the prototype:
-                    </p>
-                    <img loading="lazy" decoding="async" src="./img/jobs/roombook1.png" alt="Schedule app screen 1">
-                    <img loading="lazy" decoding="async" src="./img/jobs/roombook2.png" alt="Schedule app screen 2">
-                    <img loading="lazy" decoding="async" src="./img/jobs/roombook3.png" alt="Schedule app screen 3">
-                    <img loading="lazy" decoding="async" src="./img/jobs/roombook4.png" alt="Schedule app screen 4">
-                    <div class="modal-footer">
-                        <form method="dialog"><button class="btn btn-light">Close</button></form>
-                    </div>
-                </dialog>
-            </div>
-
-            <div class="item">
-                <div class="thumb">
-                    <img loading="lazy" decoding="async" src="./img/thumbs/deception.jpg" alt="">
-                </div>
-                <div class="info">
-                    <p class="meta">Game</p>
-                    <button type="button" class="btn-light" data-open="deception" aria-haspopup="dialog"><strong>Deception Game</strong></button>
-                    <p class="summary">A digital version of the board game, split between players' phones and a shared tablet.</p>
-                </div>
-                <dialog id="deception" aria-labelledby="deception-title">
-                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
-                    <h2 id="deception-title" class="modal-title">Deception: Murder in Hong Kong</h2>
-                    <p>
-                        The task was to digitalise the board game Deception: Murder in Hong Kong. The focus was on
-                        mapping interaction patterns and seeing how a user plays the game. The game's parts were then
-                        digitalised and evaluated against the requirements.
-                    </p>
-                    <p>
-                        Deception is a game of hidden information, so the design splits it across devices. Each
-                        player's phone is personal: it is where evidence and means of murder cards are picked, and
-                        where clue cards are sent to the board. The tablet is the shared board, with the clue
-                        categories (cause of death, location, weather, murderer's personality and motive), a scene
-                        tile and a list of solve attempts. Guesses are announced to the whole table, first as
-                        "is making a guess..." and then with the result. Key moments, such as the reversal where
-                        two players must identify the witness before trial, get their own full-screen views.
-                    </p>
-                    <p>
-                        The main challenge was keeping private information on the phones while the board stays
-                        readable for the group. An excerpt of the project's screens:
-                    </p>
-                    <div class="gallery">
-                        <img loading="lazy" decoding="async" src="./img/jobs/D1.png" alt="Deception game screen 1">
-                        <img loading="lazy" decoding="async" src="./img/jobs/D2.png" alt="Deception game screen 2">
-                        <img loading="lazy" decoding="async" src="./img/jobs/D3.png" alt="Deception game screen 3">
-                        <img loading="lazy" decoding="async" src="./img/jobs/D4.png" alt="Deception game screen 4">
-                        <img loading="lazy" decoding="async" src="./img/jobs/D5.png" alt="Deception game screen 5">
-                        <img loading="lazy" decoding="async" src="./img/jobs/D6.png" alt="Deception game screen 6">
-                    </div>
                     <div class="modal-footer">
                         <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
