@@ -316,8 +316,8 @@ main#work {
       transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
 
-    &--muted img {
-      filter: brightness(0.75);
+    &--inverted img {
+      filter: invert(1);
     }
   }
 
