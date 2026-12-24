@@ -58,9 +58,12 @@ header {
   text-decoration: overline;
 }
 .slim1 {
+  display: block;
   font-weight: 100;
   font-size: 65%;
+  line-height: 1.05;
   color: #fff;
+  margin-top: 0.45em;
   margin-left: 0.2rem;
 }
 .slim2 {
