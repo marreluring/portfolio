@@ -50,7 +50,7 @@
 
     <main id="work">
         <h1 class="lg-heading">
-            <span class="text-secondary">UX &amp; Interaction Design</span>
+            <span class="text-secondary">Selection of Design projects</span>
         </h1>
 
         <div class="projects">
@@ -98,6 +98,53 @@
                     <div class="modal-footer">
                         <a href="https://www.scania.com/group/en/home/products-and-services/features/digital-dash.html"
                             target="_blank" rel="noopener noreferrer" class="btn btn-light btn-doc">Smart Dash</a>
+                        <form method="dialog"><button class="btn btn-light">Close</button></form>
+                    </div>
+                </dialog>
+            </div>
+
+            <div class="item">
+                <div class="thumb">
+                    <img loading="lazy" decoding="async" src="./img/thumbs/skatteverket.jpg" alt="">
+                </div>
+                <div class="info">
+                    <p class="meta">Public sector &middot; Developer experience</p>
+                    <button type="button" class="btn-light" data-open="skatteverket" aria-haspopup="dialog"><strong>Skatteverket Utvecklarportalen</strong></button>
+                    <p class="summary">Design work on the Swedish Tax Agency's developer portal for APIs, open data and rule files.</p>
+                </div>
+                <dialog id="skatteverket" aria-labelledby="skatteverket-title">
+                    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+                    <h2 id="skatteverket-title" class="modal-title">Skatteverket Utvecklarportalen</h2>
+                    <p>
+                        I worked with Skatteverket, the Swedish Tax Agency, on Utvecklarportalen, its developer
+                        portal. It is where software companies, public authorities and other developers find the
+                        agency's APIs and open data, together with the documentation and instructions needed to
+                        use them.
+                    </p>
+                    <p>
+                        The portal's users are developers building products such as payroll, invoicing and
+                        accounting software. The design problem is helping them find the right data resource among
+                        many, understand how to access it and trust that what they build matches Skatteverket's
+                        own rules. The catalogue can be searched and filtered by type of data resource, category
+                        (for example declaration and reporting, housing and property, population registration) and
+                        format.
+                    </p>
+                    <p><strong>What the portal offers</strong></p>
+                    <ul>
+                        <li><strong>Open data:</strong> free for anyone to use and share without an agreement,
+                            published mainly as CSV with associated APIs.</li>
+                        <li><strong>Partner APIs:</strong> for eligible software companies and organisations, after
+                            an application and approval.</li>
+                        <li><strong>Rule files:</strong> machine-readable files that express Skatteverket's
+                            interpretation of the tax rules, so developers can run them in a rules engine instead
+                            of re-implementing the law themselves. The files are open data and follow the rules as
+                            they change.</li>
+                    </ul>
+                    <img loading="lazy" decoding="async" src="./img/skatteverket/developer-portal.jpg" alt="Utvecklarportalen on skatteverket.se with a search field and filters for type of data resource, category and format">
+                    <img loading="lazy" decoding="async" src="./img/skatteverket/rule-files-comic.jpg" alt="Comic explaining how to use Skatteverket's rule files: fetch the file from the developer portal, load it into a rules engine, generate classes from the schema and fetch new versions automatically through the Partner API">
+                    <div class="modal-footer">
+                        <a href="https://www7.skatteverket.se/portal/apier-och-oppna-data/utvecklarportalen/"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-light btn-doc">Utvecklarportalen</a>
                         <form method="dialog"><button class="btn btn-light">Close</button></form>
                     </div>
                 </dialog>
