@@ -4,7 +4,7 @@ const emailCard = document.getElementById('email-card');
 
 if (emailCard) {
     emailCard.addEventListener('click', () => {
-        const parts = ['marcus.larsson', 'volvo', 'com'];
+        const parts = ['marcus.ee', 'hotmail', 'com'];
         const address = parts[0] + '@' + parts[1] + '.' + parts[2];
 
         const link = document.createElement('a');
