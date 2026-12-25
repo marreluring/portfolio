@@ -315,6 +315,10 @@ main#work {
     img {
       transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
+
+    &--inverted img {
+      filter: invert(1);
+    }
   }
 
   .item:has(> :is(.info, .thumb):hover) .thumb {
@@ -464,9 +468,18 @@ main#work {
     }
 
     &::after {
-      content: "\2192";
       color: color.adjust($secondary-color, $lightness: -10%);
       transition: transform 0.2s ease;
+    }
+
+    &[data-open]::after {
+      content: "";
+      flex: none;
+      width: 0.45em;
+      height: 0.45em;
+      border-top: 2px solid currentColor;
+      border-right: 2px solid currentColor;
+      rotate: 45deg;
     }
   }
 
